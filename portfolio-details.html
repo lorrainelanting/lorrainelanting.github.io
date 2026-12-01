@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio Details</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link rel="icon"
+      href="./img/favicon.png"
+      type="image"
+      sizes="32x32, 16x16">
+  <link rel="icon"
+      href="./img/favicon.png"
+      type="image"
+      sizes="32x32, 16x16">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: SnapFolio
+  * Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
+  * Updated: Nov 20 2026 with Bootstrap v5.3.9
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="header-container d-flex flex-column align-items-start">
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+          <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+           <li><a href="index.html#skills"><i class="bi bi-braces navicon"></i> Skills</a></li>
+          <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+          <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+          <li><a href="index.html#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
+          <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="social-links text-center">
+        <a href="https://github.com/lorrainelanting" target="_blank" rel="noopener noreferrer" class="github"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/lorrainediannelanting" target="_blank" rel="noopener noreferrer" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <!-- Left Side: Back Button + Page Title -->
+        <div class="d-flex align-items-center gap-3 mb-2 mb-lg-0">
+          <a href="javascript:history.back()" class="back-btn-dark" aria-label="Go back">
+            <i class="bi bi-chevron-left"></i>
+          </a>
+          <h1 class="mb-0" id="project-title">Portfolio Details</h1>
+        </div>
+        <p class="mb-0 ms-lg-3" id="project-subtitle" hidden></p>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-12" id="project-gallery-heading" hidden>
+            <div class="portfolio-description">
+              <h2>Project Gallery</h2>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="portfolio-details-slider swiper init-swiper">
+
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 2000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+
+              <div class="swiper-wrapper align-items-center" id="project-images"></div>
+              <div class="swiper-pagination"></div>
+            </div>
+            <div class="cta-section mt-3 project-resource-cta" id="project-resource-cta" hidden>
+              <a class="btn btn-primary" href="#project-resource-section">
+                <i class="bi bi-arrow-down-circle"></i> View Project Resources
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="portfolio-info" data-aos="fade-left" data-aos-delay="200">
+              <h3>Project Information</h3>
+              <ul id="project-info-list"></ul>
+            </div>
+          </div>
+
+          <div class="col-lg-12">
+            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+              <h2 id="project-overview-title">Project Overview</h2>
+              <div id="project-overview"></div>
+
+              <div id="professional-project-sections" hidden>
+                <section class="mt-4">
+                  <h2>My Role</h2>
+                  <div id="project-role"></div>
+                </section>
+
+                <section class="mt-4">
+                  <h2>Key Contributions</h2>
+                  <ul id="project-contributions"></ul>
+                </section>
+
+                <section class="mt-4">
+                  <h2>Technical Stack</h2>
+                  <ul id="project-stack"></ul>
+                </section>
+
+                <section class="mt-4">
+                  <h2>Engineering Challenges</h2>
+                  <div id="project-challenges"></div>
+                </section>
+
+                <section class="mt-4" id="project-resource-section">
+                  <h2>Project Resources</h2>
+                  <div id="project-resources"></div>
+                </section>
+
+                <section class="mt-4" id="project-confidentiality-section">
+                  <h2>Confidentiality Notice</h2>
+                  <div id="project-confidentiality">
+                    <p>
+                      This project was developed as part of my professional employment. Source code and proprietary business information are not publicly disclosed.
+                    </p>
+
+                    <p>
+                      Mockups and AI-generated visualizations are used to showcase major features while respecting project confidentiality. The content highlights my personal engineering contributions and technical experience.
+                    </p>
+
+                  </div>
+                </section>
+
+                <section class="features mt-4" id="project-features" hidden>
+                  <h3 id="project-features-title">Key Features</h3>
+                  <div class="row gy-3" id="project-feature-list"></div>
+                </section>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Details Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        Designed by BootstrapMade & FolioPage
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/portfolio-details.js"></script>
+
+</body>
+
+</html>
