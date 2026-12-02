@@ -9,33 +9,83 @@
       images: ["ESR_v7.webp", "FRIS-v2.webp"],
       details: [
         { label: "Platform & Target Device", value: "Android Tablet" },
-        { label: "App users", value: "Client company employees" },
+        { label: "App users", value: "Employees of Client company" },
       ],
       profile: {
-        platform: "Android Tablet",
-        year: "[Add project year]",
-        role: "[Add your role, responsibilities, and scope of ownership.]",
+        platform: "Native Android",
+        year: "2022-2024",
+        role: "Software Engineer II - Lead Android Developer",
+        responsibilities: [
+          "Led the end-to-end architecture, technical design, and feature delivery of the Android application.",
+          "Mentored and managed a team of three junior Android developers through code reviews, task planning, and technical guidance.",
+          "Owned technical design and conflict-resolution strategies for synchronizing local Couchbase Lite data with remote APIs via Retrofit across unreliable network conditions.",
+          "Established shared UI components, architectural standards, and modular boundaries to improve code maintainability and scalability across the codebase.",
+          "Guided feature planning, technical trade-off discussions, and code reviews with engineers, product, and QA to ship reliable releases on schedule.",
+        ],
         contributions: [
-          "[Add the feature or module you implemented and your specific contribution.]",
-          "[Add technical improvements you introduced.]",
-          "[Add relevant collaboration or leadership responsibilities.]",
+          "Delivered key end-to-end features including scheduled meetings, PDF viewing and downloading, and on-screen e-signature capture.",
+          "Migrated the team from MVP to MVVM architecture to improve UI state management, separation of concerns, and testability.",
+          "Introduced dependency injection to decouple components, simplify unit testing, and streamline feature wiring across the app.",
+          "Standardized Android development practices and modern tooling across the team to improve code consistency and maintainability.",
+          "Owned the app's data management layer, covering local storage, state flow, and synchronization across online and offline states.",
         ],
         stack: [
-          "[Add languages, frameworks, libraries, architecture, and development tools.]",
+          "Android, Kotlin, Kotlin Coroutines, MVVM Architecture, Retrofit, Dagger Hilt, Glide, Couchbase Lite, Firebase - Crashlytics and App Distribution, CI/CD, Gitlab, JUnit, Mockito",
         ],
         challenges: [
           {
-            challenge: "[Describe a specific engineering challenge.]",
-            approach: "[Explain the approach you took.]",
-            result: "[Summarize the measurable or observable result.]",
+            challenge:
+              "Offline-First Data Persistence and Sync Conflict Resolution",
+            approach: [
+              "Designed an offline-first repository layer with Couchbase Lite as the single source of truth, allowing all reads and writes to complete without network access.",
+              "Used Kotlin Coroutines and Flow to publish reactive database updates to the UI while queueing outbound changes for Retrofit synchronization when connectivity returned.",
+              "Established deterministic conflict-resolution rules to reconcile local edits with remote server updates.",
+            ],
+            result:
+              "Enabled uninterrupted field workflows with no data loss during intermittent connectivity and near-instant loading of offline records.",
+          },
+          {
+            challenge:
+              "Off-Main-Thread PDF Generation and Memory-Safe Rendering",
+            approach: [
+              "Moved PDF creation, layout drawing, and file I/O to Dispatchers.IO with Kotlin Coroutines to keep the main thread responsive.",
+              "Streamed generated PDFs to app-specific storage and integrated FileProvider and PdfRenderer for secure viewing and sharing under Android scoped storage.",
+              "Managed bitmap recycling and page-by-page rendering to prevent memory spikes in multi-page documents.",
+            ],
+            result:
+              "Eliminated UI freezes during report export and prevented OutOfMemoryError crashes on large multi-page documents.",
+          },
+          {
+            challenge:
+              "Decoupled Architecture for Offline, Sync, and Document Workflows",
+            approach: [
+              "Separated data, domain, and presentation dependencies with Dagger Hilt and lifecycle-appropriate component scopes.",
+              "Isolated Couchbase Lite DAOs, Retrofit API services, and PDF generators behind clean interfaces to reduce tight coupling.",
+              "Bound asynchronous operations to structured coroutine scopes to prevent memory leaks during screen transitions.",
+            ],
+            result:
+              "Simplified unit-test mocking and accelerated delivery of new form and document features with fewer lifecycle-related defects.",
           },
         ],
-        resources:
-          "[Add approved GitHub, demo, or documentation links, or note that none are public.]",
+        resources: {
+          description: "Screenshot from public official website.",
+          screenshots: [
+            {
+              image: "ESR_v7.webp",
+              label: "Equipment Service Report Screen",
+              description: "",
+            },
+            {
+              image: "FRIS-v2.webp",
+              label: "Fuel Request Issuance Slip Screen",
+              description: "",
+            },
+          ],
+        },
       },
       overview: [
         {
-          text: "A white-label application designed to support the operational needs of different businesses. It consists of two customized applications, each tailored to the workflows and requirements of its respective company.",
+          text: "A white-label offline-first Android application designed to support the operational needs of different businesses, consisting of two customized applications tailored to the specific workflows and requirements of each company. Key capabilities include meeting scheduling, on-device PDF generation, viewing, and downloading, and touch-based e-signature capture.",
         },
         {
           heading:
@@ -106,7 +156,7 @@
       ],
       profile: {
         platform: "Native Android",
-        year: "2022 - 2024",
+        year: "2024 - 2026",
         role: "Android Developer",
         responsibilities: [
           "Developed and maintained application features using native Android technologies.",
@@ -121,7 +171,7 @@
           "Contributed to application quality and stability by maintaining existing features, implementing enhancements, and conducting unit and UI tests.",
         ],
         stack: [
-          "Kotlin, Kotlin Coroutines, Retrofit, Dagger Hilt, Room Database, Third-party chat SDK, Android Media3 ExoPlayer, Amazon IVS Player SDK, Firebase - Crashlytics and App Distribution, CI/CD, Gitlab, Maven, JUnit, Espresso, Mockito",
+          "Kotlin, Kotlin Coroutines, Clean MVVM Architecture, Retrofit, Dagger Hilt, Room Database, Third-party chat SDK, Android Media3 ExoPlayer, Amazon IVS Player SDK, Glide, Firebase - Crashlytics and App Distribution, CI/CD, Gitlab, Maven, JUnit, Espresso, Mockito",
         ],
         challenges: [
           {
@@ -187,12 +237,13 @@
             ],
             approach:
               "Rather than waiting for the backend API to be completed, I used mock data to build and test the frontend functionality independently. I also maintained close communication with the backend team to align on API structures, expected responses, and integration requirements.",
-            result: "[Summarize the measurable or observable result.]",
+            result:
+              "This allowed me to continue frontend development without delays, test functionality early, and ensure a smoother integration once the backend APIs were ready.",
           },
         ],
         resources: {
           description:
-            "Public-facing project preview for the live streaming and chat application.",
+            "Project preview for the live streaming and chat application.",
           screenshots: [
             {
               image: "zeta-login.png",
