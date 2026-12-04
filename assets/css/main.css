@@ -349,7 +349,7 @@ h6 {
 # Global Footer
 --------------------------------------------------------------*/
 .footer {
-  color: var(--default-color);
+  color: #444444;
   background-color: var(--background-color);
   font-size: 14px;
   padding: 0 0 40px 0;
@@ -2368,7 +2368,8 @@ section,
   background: color-mix(in srgb, var(--default-color), transparent 94%);
 }
 
-.portfolio-details .project-resource-image img {
+.portfolio-details .project-resource-image img,
+.portfolio-details .project-resource-image video {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;

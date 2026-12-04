@@ -3,6 +3,7 @@
 
   const projects = {
     repnotes: {
+      id: "rep",
       title: "Repnotes Project",
       category: "Professional Project",
       portfolioFilter: "filter-professional",
@@ -138,8 +139,9 @@
       ],
     },
     zeta: {
+      id: "zt",
       title: "Live streaming & Chat App",
-      category: "Native Android",
+      category: "Native Android | Flutter",
       portfolioFilter: "filter-professional",
       images: [
         "zeta-preview.jpg",
@@ -155,23 +157,26 @@
         { label: "Supported Country", value: "China" },
       ],
       profile: {
-        platform: "Native Android",
+        platform: "Android | iOS",
         year: "2024 - 2026",
-        role: "Android Developer",
+        role: "Mobile Developer",
         responsibilities: [
-          "Developed and maintained application features using native Android technologies.",
+          "Develop and maintain application features using native Android technologies.",
           "Implemented reusable components to improve code maintainability.",
+          "Develop and maintain the in-house chat SDK module.",
           "Participated in technical discussions and feature planning.",
           "Collaborated with team members to deliver application requirements.",
           "Contributed to technical decisions and application improvements.",
+          "Verify, build, and release application in different environments.",
         ],
         contributions: [
           "Developed and maintained key application features, including the live streaming module, group chat rooms, scheduled matches, and user profile.",
           "Introduced and shared Kotlin Coroutine Dispatcher best practices with the development team to improve concurrency handling, thread management, and UI responsiveness.",
           "Contributed to application quality and stability by maintaining existing features, implementing enhancements, and conducting unit and UI tests.",
+          "Migrate the legacy third-party chat SDK into an in-house chat SDK module to support the updated and modern technologies.",
         ],
         stack: [
-          "Kotlin, Kotlin Coroutines, Clean MVVM Architecture, Retrofit, Dagger Hilt, Room Database, Third-party chat SDK, Android Media3 ExoPlayer, Amazon IVS Player SDK, Glide, Firebase - Crashlytics and App Distribution, CI/CD, Gitlab, Maven, JUnit, Espresso, Mockito",
+          "Kotlin, Kotlin Coroutines, Flutter, Dart, Pigeon, Clean MVVM Architecture, Retrofit, Dagger Hilt, Room Database, Third-party chat SDK, Android Media3 ExoPlayer, Amazon IVS Player SDK, Android library module, Glide, Firebase - Crashlytics and App Distribution, CI/CD, Gitlab, Maven, JUnit, Espresso, Mockito",
         ],
         challenges: [
           {
@@ -357,40 +362,117 @@
       ],
     },
     wellbet: {
-      title: "WellBet",
-      category: "Entertainment & Digital Wallet App",
+      id: "wb",
+      title: "Entertainment & Digital Wallet App",
+      category: "Native Android | Flutter",
       portfolioFilter: "filter-professional",
-      images: ["portfolio-portrait-2.webp"],
+      images: [
+        "wb-home.jpg",
+        "wb-promo.jpg",
+        "wb-user-level.jpg",
+        "wb-uc.jpg",
+        "wb-login.jpg",
+        "wb-register.jpg",
+      ],
       details: [
-        { label: "Application Name", value: "Wellbet" },
-        { label: "Download Channel", value: "Official Wellbet website" },
+        { label: "Download Channel", value: "Client's offiial website" },
         { label: "Supported Country", value: "China" },
       ],
       profile: {
-        platform: "[Add platform and target device]",
-        year: "[Add project year]",
-        role: "[Add your role, responsibilities, and scope of ownership.]",
+        platform: "Android | iOS",
+        year: "2024-2026",
+        role: "Mobile Developer",
+        responsibilities: [
+          "Developed and maintained application features using native Android technologies.",
+          "Implemented reusable components to improve code maintainability.",
+          "Develop and maintain the in-house chat SDK module.",
+          "Participated in technical discussions and feature planning.",
+          "Collaborated with team members to deliver application requirements.",
+          "Contributed to technical decisions and application improvements.",
+          "Test, build, and release application in different environments.",
+        ],
         contributions: [
-          "[Add the feature or module you implemented and your specific contribution.]",
-          "[Add technical improvements you introduced.]",
-          "[Add relevant collaboration or leadership responsibilities.]",
+          "Developed and maintained key application features, including the live streaming module, group chat rooms, scheduled matches, and user profile.",
+          "Introduced and shared Kotlin Coroutine Dispatcher best practices with the development team to improve concurrency handling, thread management, and UI responsiveness.",
+          "Contributed to application quality and stability by maintaining existing features, implementing enhancements, and conducting unit and UI tests.",
         ],
         stack: [
-          "[Add languages, frameworks, libraries, architecture, and development tools.]",
+          "Kotlin, Kotlin Coroutines, Flutter, Dart, Pigeon, Clean MVVM Architecture, Retrofit, Dagger Hilt, Room Database, Third-party chat SDK, Android Media3 ExoPlayer, Amazon IVS Player SDK, Glide, Wallet SDK, Firebase - Crashlytics and App Distribution, CI/CD, Gitlab, Maven, JUnit, Espresso, Mockito",
         ],
         challenges: [
           {
-            challenge: "[Describe a specific engineering challenge.]",
-            approach: "[Explain the approach you took.]",
-            result: "[Summarize the measurable or observable result.]",
+            challenge: [
+              {
+                title: "Integration of Authentication via Digital wallet",
+                description:
+                  "Integrating WalletConnect to enable digital wallet authentication required upgrading Android dependencies, including Kotlin and Android Gradle Plugin (AGP). However, these upgrades caused compatibility issues with the existing third-party Chat SDK, which was no longer maintained. ",
+              },
+            ],
+            approach: [
+              {
+                item: 1,
+                value:
+                  "We developed an in-house Chat SDK to maintain chat functionality and ensure compatibility with the updated Android environment.",
+              },
+            ],
+            result:
+              "Improved the application's long-term maintainability and flexibility when integrating future third-party libraries and services.",
           },
         ],
-        resources:
-          "[Add approved GitHub, demo, or documentation links, or note that none are public.]",
+        resources: {
+          description:
+            "Screenshots and an AI-generated live-streaming video demo for visualization purposes. The screenshots show the app's interface for users who are not logged in.",
+          screenshots: [
+            {
+              image: "wb-home.jpg",
+              label: "Home",
+              description: "Home screen.",
+            },
+            {
+              image: "wb-level.jpg",
+              label: "Level",
+              description: "User level screen.",
+            },
+            {
+              image: "wb-login.jpg",
+              label: "Login",
+              description: "Login screen.",
+            },
+            {
+              image: "wb-promo.jpg",
+              label: "Promotions",
+              description: "Promotions screen.",
+            },
+            {
+              image: "wb-register.jpg",
+              label: "Registration",
+              description:
+                "Registration screen offering multiple sign-up options: username and password, email, or crypto wallet.",
+            },
+            {
+              image: "wb-uc.jpg",
+              label: "User Center",
+              description: "User center screen.",
+            },
+            {
+              image: "wb-user-level.jpg",
+              label: "User Level",
+              description: "User level screen.",
+            },
+          ],
+          videos: [
+            {
+              src: "wb-livestream.mp4",
+              label: "Live Stream Demo",
+              description:
+                "An AI-generated video demo showcasing the live-streaming experience, featuring two tabs: Chat and Voting.",
+            },
+          ],
+        },
       },
       overview: [
         {
-          text: "Wellbet is a sports entertainment application designed to provide users with a centralized platform for following real-time sports updates, accessing rewards and promotions, and managing their digital wallet. The application allows users to stay informed about ongoing and upcoming sports matches across multiple sports categories. It also provides account and wallet management functionalities, enabling users to monitor their wallet balance, review transaction history, and manage deposit and withdrawal activities. Additionally, Wellbet integrates a Live Stream Plaza feature powered by Zeta, allowing users to access live streaming content directly within the Wellbet application. Through its combination of sports information, rewards, digital wallet services, and live streaming integration, Wellbet aims to deliver a comprehensive and convenient sports entertainment experience.",
+          text: "This app is a sports entertainment application designed to provide users with a centralized platform for following real-time sports updates, accessing rewards and promotions, and managing their digital wallet. The application allows users to stay informed about ongoing and upcoming sports matches across multiple sports categories. It also provides account and wallet management functionalities, enabling users to monitor their wallet balance, review transaction history, and manage deposit and withdrawal activities. Additionally, this app integrates a Live Stream Plaza feature powered by Zt, allowing users to access live streaming content directly within the WB application. Through its combination of sports information, rewards, digital wallet services, and live streaming integration, this app aims to deliver a comprehensive and convenient sports entertainment experience.",
         },
       ],
       features: [
@@ -414,11 +496,11 @@
         },
         {
           icon: "bi-play-btn",
-          title: "Live Stream Plaza - Zeta Integration",
+          title: "Live Stream Plaza",
           descriptions: [
-            "Connect Wellbet users to Zeta's live streaming experience.",
+            "Connect WB users to Zt's live streaming experience.",
             "Browse available and featured live streams from the Live Stream Plaza.",
-            "Provide a convenient way to access streaming content through Wellbet.",
+            "Provide a convenient way to access streaming content through WB.",
           ],
         },
         {
@@ -434,6 +516,7 @@
       ],
     },
     "weather-app": {
+      id: "weather-app",
       title: "Weather App",
       category: "Generic App",
       portfolioFilter: "filter-personal",
@@ -446,6 +529,7 @@
       ],
     },
     maj: {
+      id: "maj",
       title: "MAJ",
       category: "Ordering App",
       portfolioFilter: "filter-personal",
@@ -458,6 +542,7 @@
       ],
     },
     memobly: {
+      id: "memobly",
       title: "Memobly",
       category: "Task Management App",
       portfolioFilter: "filter-personal",
@@ -472,10 +557,11 @@
   };
 
   const projectId = new URLSearchParams(window.location.search).get("id");
-  const project =
-    projectId && Object.prototype.hasOwnProperty.call(projects, projectId)
-      ? projects[projectId]
-      : null;
+  const project = projectId
+    ? Object.values(projects).find(function (item) {
+        return item.id === projectId;
+      }) || null
+    : null;
   const title = document.querySelector("#project-title");
   const images = document.querySelector("#project-images");
   const resourceCta = document.querySelector("#project-resource-cta");
@@ -553,7 +639,7 @@
 
   const details = [
     {
-      label: projectId === "repnotes" ? "Project type" : "Category",
+      label: project.id === "rep" ? "Project type" : "Category",
       value: project.category,
     },
   ].concat(project.details);
@@ -741,7 +827,9 @@
             resourceData &&
             ((resourceData.description && resourceData.description.trim()) ||
               (Array.isArray(resourceData.screenshots) &&
-                resourceData.screenshots.length > 0)),
+                resourceData.screenshots.length > 0) ||
+              (Array.isArray(resourceData.videos) &&
+                resourceData.videos.length > 0)),
           );
     resourceCta.hidden = !hasResourceContent;
 
@@ -758,44 +846,71 @@
         resources.appendChild(resourceParagraph);
       }
 
+      const resourceItems = [];
       if (Array.isArray(resourceData.screenshots)) {
+        resourceData.screenshots.forEach(function (screenshot) {
+          resourceItems.push({ type: "image", resource: screenshot });
+        });
+      }
+      if (Array.isArray(resourceData.videos)) {
+        resourceData.videos.forEach(function (video) {
+          resourceItems.push({ type: "video", resource: video });
+        });
+      }
+
+      if (resourceItems.length > 0) {
         const resourceGrid = document.createElement("div");
         resourceGrid.className = "project-resource-grid";
 
-        resourceData.screenshots.forEach(function (screenshot) {
+        resourceItems.forEach(function (resourceItem) {
+          const resource = resourceItem.resource;
+          const isVideo = resourceItem.type === "video";
           const card = document.createElement("article");
           card.className = "project-resource-card";
 
-          const imageWrap = document.createElement("div");
-          imageWrap.className = "project-resource-image";
-          const image = document.createElement("img");
-          image.src =
-            "assets/img/portfolio/" +
-            (typeof screenshot === "string" ? screenshot : screenshot.image);
-          image.alt =
-            typeof screenshot === "string"
-              ? project.title + " project resource"
-              : screenshot.label || project.title + " project resource";
-          image.loading = "lazy";
-          imageWrap.appendChild(image);
-          card.appendChild(imageWrap);
+          const mediaWrap = document.createElement("div");
+          mediaWrap.className = "project-resource-image";
+          if (isVideo) {
+            const video = document.createElement("video");
+            video.src = "assets/img/portfolio/" + resource.src;
+            video.controls = true;
+            video.preload = "metadata";
+            video.playsInline = true;
+            video.setAttribute(
+              "aria-label",
+              resource.label || project.title + " project video",
+            );
+            mediaWrap.appendChild(video);
+          } else {
+            const image = document.createElement("img");
+            image.src =
+              "assets/img/portfolio/" +
+              (typeof resource === "string" ? resource : resource.image);
+            image.alt =
+              typeof resource === "string"
+                ? project.title + " project resource"
+                : resource.label || project.title + " project resource";
+            image.loading = "lazy";
+            mediaWrap.appendChild(image);
+          }
+          card.appendChild(mediaWrap);
 
-          if (typeof screenshot !== "string") {
+          if (typeof resource !== "string") {
             const body = document.createElement("div");
             body.className = "project-resource-card-body";
-            if (screenshot.label) {
+            if (resource.label) {
               const label = document.createElement("h3");
-              label.textContent = screenshot.label;
+              label.textContent = resource.label;
               body.appendChild(label);
             }
-            if (screenshot.description) {
+            if (resource.description) {
               const description = document.createElement("p");
-              description.textContent = screenshot.description;
+              description.textContent = resource.description;
               body.appendChild(description);
             }
-            if (screenshot.link) {
+            if (resource.link) {
               const link = document.createElement("a");
-              link.href = screenshot.link;
+              link.href = resource.link;
               link.textContent = "View resource";
               link.target = "_blank";
               link.rel = "noopener noreferrer";
